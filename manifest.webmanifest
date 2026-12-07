@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "반찬레이더",
+  "short_name": "반찬레이더",
+  "description": "경쟁 반찬가게 메뉴 · 연령대별 트렌드 · 인플루언서 음식 트렌드",
+  "lang": "ko",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF6EE",
+  "theme_color": "#FBF6EE",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

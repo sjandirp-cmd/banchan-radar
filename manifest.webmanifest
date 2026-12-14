@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "트렌드 검색",
+  "short_name": "트렌드 검색",
+  "description": "경쟁 반찬가게 메뉴 · 연령대별 트렌드 · 인플루언서 음식 트렌드",
+  "lang": "ko",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F7F8",
+  "theme_color": "#F7F7F8",
+  "icons": [
+    { "src": "icons/trendy-v3-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/trendy-v3-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/trendy-v3-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
